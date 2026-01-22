@@ -29,11 +29,13 @@ def write_nucleotide_fasta(nt_out, ref_name: str, genbank_record) -> None:
     nt_record = SeqIO.SeqRecord(
         genbank_record.seq,
         id=ref_name,
+        description="",
     )
     SeqIO.write(nt_record, nt_out, "fasta")
 
 
 def write_protein_fastas(aa_out, ref_name: str, genbank_record) -> None:
+    protein_id = 0
     for cds_feature in genbank_record.features:
         if cds_feature.type != "CDS":
             continue
@@ -42,13 +44,14 @@ def write_protein_fastas(aa_out, ref_name: str, genbank_record) -> None:
         if not translation:
             continue
 
-        protein_id = cds_feature.qualifiers.get("protein_id", ["unknown"])[0]
+        protein_id += 1
         aa_seq = translation[0]
 
         SeqIO.write(
             SeqIO.SeqRecord(
                 seq=Seq.Seq(aa_seq),
-                id=f"{ref_name}|{protein_id}",
+                id=f"{ref_name}|CDS{protein_id}",
+                description="",
             ),
             aa_out,
             "fasta",
