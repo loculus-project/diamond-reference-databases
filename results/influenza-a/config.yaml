@@ -11,6 +11,10 @@ references:
   seg3-h1n1: NC_002022.1
   seg3-h3n2: NC_007371.1
   seg3-h2n2: NC_007376.1
+  seg4-h1n1pdm: NC_026433.1
+  seg4-h1n1: NC_002017.1
+  seg4-h3n2: NC_007366.1
+  seg4-h2n2: NC_007374.1
   seg4-h3_h3n8: CY028836
   seg4-h4_h4n6: CY181241
   seg4-h5_h5n1: NC_007362.1
@@ -32,6 +36,10 @@ references:
   seg5-h1n1: NC_002019.1
   seg5-h3n2: NC_007369.1
   seg5-h2n2: NC_007378.1
+  seg6-h1n1pdm: NC_026434.1
+  seg6-h1n1: NC_002018.1
+  seg6-h3n2: NC_007368.1
+  seg6-h2n2: NC_007382.1
   seg6-n1_h5n1: NC_007361.1
   seg6-n2_h6n2: CY130032
   seg6-n2_h9n2: NC_004909.1
